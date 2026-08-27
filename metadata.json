@@ -1,0 +1,6 @@
+{
+  "name": "Alavancagem Visionária - E-book Interativo",
+  "description": "E-book e leitor interativo diagramado na paleta Synthwave/Neon: O Guia Definitivo do Consórcio como Ferramenta de Lucro e Liberdade Financeira por Samuel Shepard Fragoso, com 34 capítulos completos, calculadoras financeiras, simulador de lances e estudos de caso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

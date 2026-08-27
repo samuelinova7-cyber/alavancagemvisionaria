@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-magenta: #FF007F;
+    --color-magenta-glow: rgba(255, 0, 127, 0.4);
+    --color-night: #070B19;
+    --color-deep-blue: #0D162C;
+    --color-sunset: #FF6B35;
+    --color-sunset-glow: rgba(255, 107, 53, 0.35);
+    --color-sand: #D4A373;
+    --color-sand-light: #EBD5BE;
+    --color-ice: #F8FAFC;
+    --color-dark-card: #0E172A;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Outfit', 'Space Grotesk', sans-serif;
+  }
+
+  .font-title-accent {
+    font-family: 'Syne', 'Outfit', sans-serif;
+  }
+
+  .font-mono-numbers {
+    font-family: 'Space Grotesk', monospace;
+  }
+}
+
+/* Custom Neon & Synthwave Utility Classes */
+.text-neon-magenta {
+  color: #FF007F;
+  text-shadow: 0 0 12px rgba(255, 0, 127, 0.6), 0 0 24px rgba(255, 0, 127, 0.25);
+}
+
+.text-neon-sunset {
+  color: #FF6B35;
+  text-shadow: 0 0 12px rgba(255, 107, 53, 0.5);
+}
+
+.border-neon-magenta {
+  border-color: #FF007F;
+  box-shadow: 0 0 15px rgba(255, 0, 127, 0.3);
+}
+
+.bg-synthwave-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 0, 127, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 107, 53, 0.07) 1px, transparent 1px);
+}
+
+.bg-sunset-gradient {
+  background: linear-gradient(135deg, rgba(255, 0, 127, 0.18) 0%, rgba(255, 107, 53, 0.15) 50%, rgba(13, 22, 44, 0.8) 100%);
+}
+
+.glow-magenta-sm {
+  box-shadow: 0 0 15px -3px rgba(255, 0, 127, 0.4);
+}
+
+.glow-sunset-sm {
+  box-shadow: 0 0 15px -3px rgba(255, 107, 53, 0.35);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070B19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 0, 127, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF007F;
+}
+
+/* Print Stylesheet for E-book Export */
+@media print {
+  body {
+    background-color: #FFFFFF !important;
+    color: #111827 !important;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+  
+  .chapter-container {
+    page-break-inside: avoid;
+  }
+}
